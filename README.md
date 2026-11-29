@@ -37,7 +37,7 @@ Sistema monolítico MVC com foco em organização de domínio, integridade refer
 * **Validação Centralizada:** Regras unificadas para criação e atualização (validação de URLs, integridade referencial e limites históricos dinâmicos).
 * **Qualidade:** Suíte de testes de feature com LazilyRefreshDatabase e padronização de estilo PSR-12 automatizada via **Laravel Pint**.
 
-##### 4. [Landing Page & Triagem Jurídica](https://github.com/Dev-Paola) *(PHP 8.3 Puro • Vanilla JS • SQLite • PDO)*
+##### 4. [Landing Page & Triagem Jurídica](https://github.com/Dev-Paola/Landing_Page_Advocacia) *(PHP 8.3 Puro • Vanilla JS • SQLite • PDO)*
 
 Evolução de uma interface institucional responsiva para um sistema de captação e triagem de clientes sem dependência de frameworks: 
 
