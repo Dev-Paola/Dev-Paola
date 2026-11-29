@@ -29,7 +29,7 @@ API REST estruturada seguindo padrões corporativos de separação de responsabi
 * **Robustez e Padronização:** Controle de estados via Enum, validação declarativa com **Bean Validation** e tratamento global de exceções com @RestControllerAdvice (400 e 404 padronizados).
 * **Testes e Containerização:** Testes de integração ponta a ponta com @SpringBootTest e MockMvc, empacotamento Gradle e ambiente pronto via Docker Compose.
 
-##### 3. [Booklist — Gerenciamento de Acervo Literário](https://github.com/Dev-Paola) *(Laravel 13 • Blade • Tailwind CSS 4 • SQLite)*
+##### 3. [Booklist — Gerenciamento de Acervo Literário](https://github.com/Dev-Paola/BibliotecaPhpLaravel) *(Laravel 13 • Blade • Tailwind CSS 4 • SQLite)*
 
 Sistema monolítico MVC com foco em organização de domínio, integridade referencial e qualidade de código: 
 
