@@ -52,5 +52,5 @@ Evolução de uma interface institucional responsiva para um sistema de captaç�
 
 #### 📫 Contato
 
-* **LinkedIn:** [linkedin.com/in/seu-usuario](https://www.linkedin.com/)
+* **LinkedIn:** [linkedin.com/in/paola-almeida-costa](https://www.linkedin.com/)
 * **GitHub:** [github.com/Dev-Paola](https://github.com/Dev-Paola)
