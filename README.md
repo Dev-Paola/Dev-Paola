@@ -13,7 +13,7 @@ Tenho interesse especial em sistemas corporativos e financeiros onde confiabilid
 
 #### 🚀 Projetos em Destaque
 
-##### 1. [Cardápio Virtual — Sistema Full-Stack Desacoplado](https://github.com/Dev-Paola) *(Laravel 13 • Angular 22 • Docker • MySQL • Redis)*
+##### 1. [Cardápio Virtual — Sistema Full-Stack Desacoplado](https://github.com/Dev-Paola/CardapioVirtual) *(Laravel 13 • Angular 22 • Docker • MySQL • Redis)*
 
 Aplicação full-stack conteinerizada com foco em **segurança comercial e integridade transacional**: 
 
